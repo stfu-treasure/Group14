@@ -41,11 +41,11 @@ public class Student extends Person {
         this.UserName = UserName;
     }
 
-    private String getPassword() {
+    public String getPassword() {
         return Password;
     }
 
-    private void setPassword(String Password){
+    public void setPassword(String Password){
         this.Password = Password;
     }
 }
