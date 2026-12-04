@@ -1,4 +1,4 @@
-<img width="1601" height="916" alt="image" src="https://github.com/user-attachments/assets/f4c94e6b-8f4a-4b3a-837a-4a897b6667e5" /># Group14
+
 A Student MarketPlace System For Mr Isioma project
 
 ## 1. Project Overview
